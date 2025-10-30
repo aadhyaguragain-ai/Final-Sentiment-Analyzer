@@ -1,0 +1,235 @@
+body{
+    background: linear-gradient(to bottom right, #f0f4ff, #dbe4ff);
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    min-height: 70vh;
+    justify-content: center;
+
+}
+
+/*Title part*/
+.one{
+    text-align: center;
+    
+}
+
+.one h1{
+font-size: 32px;
+font-weight: bold;
+color: black;
+margin-bottom: 12px;
+}
+
+/*Instruction part*/
+.two{
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 40px;
+}
+
+.two p{
+font-size: 20px;
+color: black;
+}
+
+/*Div container part*/
+.container{
+    background-color: white;
+    padding: 48px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+
+/*Input part*/
+.input{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+  
+    
+}
+
+input[type="text"]{
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    background-color: whitesmoke;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+
+/*When clicked on the input button that part*/
+input[type="text"]:focus{
+     outline: none;
+     background-color: #f7fafc;
+     border-color: skyblue;
+     box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+
+/*Analyze button part*/
+button{
+   width: 100%;
+    padding: 16px;
+    font-size: 16px;
+    font-weight: 600 ;
+    color: white;
+    background-color: rgb(151, 166, 251);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+/*Analyze button hover styling part*/
+button:hover{
+    background: linear-gradient(to right, #7b5fff, #a07bff); 
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(102, 126, 234, 0.3);  
+   
+}
+
+/*Save box part*/
+
+.save{
+     margin-top: 24px;
+    padding: 20px;
+    background-color: rgb(151, 166, 251);
+    border-radius: 8px;
+    text-align: center;
+    color: white
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+form label {
+    font-size: 16px;
+    font-weight: 600;
+    color: black;
+    margin-bottom: -12px;
+}
+
+.container > button:last-child {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: white;
+    color: grey;
+    font-size: 20px;
+    transition: all 0.2s ease;
+}
+
+.container > button:last-child:hover {
+    background-color: whitesmoke;
+    color: black;
+}
+
+.container {
+    position: relative;
+}
+/* Add these new styles to your existing style.css */
+
+.user-info {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 14px;
+    color: #667eea;
+    font-weight: 600;
+}
+
+.logout-btn {
+    background: none !important;
+    border: none;
+    color: #667eea;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: underline;
+    padding: 0 !important;
+    margin-left: 10px;
+    width: auto !important;
+}
+
+.logout-btn:hover {
+    color: #5568d3 !important;
+    background: none !important;
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+.message {
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: none;
+    text-align: center;
+    font-weight: 600;
+}
+
+.toggle-text {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #64748b;
+}
+
+.toggle-link {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.toggle-link:hover {
+    text-decoration: underline;
+}
+
+.saved-list {
+    width: 100%;
+    margin-top: 20px;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.saved-item {
+    background-color: #f8fafc;
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    border-left: 4px solid #667eea;
+}
+
+.saved-item strong {
+    display: block;
+    margin-bottom: 8px;
+    color: #334155;
+}
+
+.saved-item p {
+    margin: 4px 0;
+    color: #475569;
+}

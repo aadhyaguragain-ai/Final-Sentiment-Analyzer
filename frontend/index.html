@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TextSentiment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- User info in corner -->
+        <div class="user-info" id="userInfo" style="display: none;">
+            <span id="username"></span>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+
+        <div class="one"><h1>Text-Sentiment-Analyzer</h1></div>
+        <div class="two"><p>Enter your text 😊</p></div>
+        
+        <div class="message" id="message"></div>
+        
+        <div class="input">
+            <input type="text" id="inputtext" placeholder="Type something..."/>
+            <input type="text" readonly placeholder="Results will appear here...." id="resultbox">
+            <button id="analyzebutton">Analyze❗</button>
+            <button id="savebutton" style="display: none;">Save Analysis</button>
+            <button id="viewSavedBtn" style="display: none;" onclick="window.location.href='saved.html'">View Saved</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
